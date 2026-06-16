@@ -1,0 +1,8 @@
+{
+  "name": "Remix: TalentMatch AI",
+  "description": "Smart, precision-driven candidate matchmaking and ranking platform leveraging semantic reasoning, career longevity, skill matching, and behavioral signals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
